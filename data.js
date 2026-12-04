@@ -865,6 +865,28 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/teduh-capex-afe-desk",
       note: "Synthetic data from a seeded generator; Teduh Samudera Energy is fictional. Published as a repository and a rebuild guide, not a live tenant, with the limits named: AFE numbers are given by the app rather than the flow, the detail page uses a slicer rather than drill-through, and spend is as at the last nightly run."
+    },
+    {
+      id: "wc2027-first-light",
+      category: "Analytic Dashboard",
+      domain: "Data Storytelling",
+      no: "26",
+      kind: "powerbi",
+      title: "First Light — Where to Look for a Second Earth",
+      meta: "4 pages · 4 tooltip cards",
+      award: "World Champs 2027 · Round 2",
+      image: "img/first-light.jpg",
+      desc: "Is there another Earth out there? Not yet. But for the first time, we know where to look. Four pages for a fictional Second Earth Selection Board: why it matters, how 6,470 known worlds were found, a written rule for what Earth-like means, and a shortlist ranked on how like home, how sure and how near each world is.",
+      use: "Any shortlist a board has to defend: a stated rule, a ranking that holds when the priorities change, and an honest count of what is not known.",
+      tags: ["Power BI", "DAX", "Data Storytelling", "Uncertainty", "Missing Data", "Accessibility"],
+      signals: [
+        { v: "6,470", k: "Known worlds beyond our solar system. None is a second Earth yet" },
+        { v: "21", k: "Pass the rule: rocky size and warm enough for liquid water" },
+        { v: "4 of 21", k: "Stay in the top 7 whatever the Board puts first" }
+      ],
+      note: "Power BI Dataviz World Champs 2027 — Round 2, Find Us a Second Earth. NASA Exoplanet Archive data frozen 15 Nov 2026, as provided by the contest. Built-in visuals only.",
+      community: "https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/first-light--power-bi-dataviz-world-championships-2027-r2/5455264",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiYjc5NTU4ZTAtMWM0Yi00ZjhkLTkzYmYtYzlkZWY4ZmU2YjU2IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
     }
   ],
 

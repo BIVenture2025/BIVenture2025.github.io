@@ -887,6 +887,28 @@ const CV = {
       note: "Power BI Dataviz World Champs 2027 — Round 2, Find Us a Second Earth. NASA Exoplanet Archive data frozen 15 Nov 2026, as provided by the contest. Built-in visuals only.",
       community: "https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/first-light--power-bi-dataviz-world-championships-2027-r2/5455264",
       url: "https://app.powerbi.com/view?r=eyJrIjoiYjc5NTU4ZTAtMWM0Yi00ZjhkLTkzYmYtYzlkZWY4ZmU2YjU2IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
+    },
+    {
+      id: "teduh-cash-pack",
+      category: "Analytic Dashboard",
+      domain: "Treasury & Liquidity",
+      no: "27",
+      kind: "report",
+      title: "13-Week Cash and Liquidity Pack — Teduh Samudera Energy",
+      meta: "5 pages · import model · 47 weekly forecast snapshots",
+      image: "img/teduh-cash.jpg",
+      desc: "A CFO needs four answers every Friday: how much cash and headroom there is, whether any of the next 13 weeks falls below the minimum cash buffer and what RC draw would cover it, how far to trust the forecast, and which partner is late on cash calls. This pack answers them in five pages whose titles are computed from the data. Cash stays above the RM 150 m buffer in 12 of 13 weeks; a RM 23.6 m draw on the revolving credit covers the one week that does not. The accuracy page shows the forecast's weak spot honestly: capex is right in total but a week early, which bias alone cannot see. A slicer replays the pack as of any earlier Friday.",
+      use: "Treasury and finance teams that run a weekly 13-week cash forecast, and joint-venture operators that need cash calls, headroom and forecast accuracy on one page.",
+      tags: ["Power BI", "PBIP", "DAX", "DAX User-Defined Functions", "Treasury", "Cash Forecasting", "Liquidity", "Forecast Accuracy", "Oil & Gas", "Python"],
+      signals: [
+        { v: "RM 23.6 m", k: "RC draw that covers the one forecast week below the RM 150 m buffer" },
+        { v: "14 / 14", k: "Headline figures equal to an independent recount from the raw data" },
+        { v: "99 / 99", k: "Weeks where opening + receipts − payments = the bank balances" }
+      ],
+      guide: "https://biventure2025.github.io/teduh-samudera-cash-pack-pbi/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/teduh-samudera-cash-pack-pbi",
+      note: "Synthetic data, fixed seed, January 2025 to November 2026; Teduh Samudera Energy and its partners are fictional and no figure represents a real company, bank or person. Published as source files, not a live report: the generator, an independent recount, the model, the report and a rebuild guide, with the limits named: titles state what the data shows rather than its cause, and forecast timing is shown by a chart, not a measure."
     }
   ],
 

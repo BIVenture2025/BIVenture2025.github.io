@@ -325,15 +325,18 @@ footer{background:var(--ink);color:#75736C;padding:36px 0;font-size:12.5px}
   .steps{padding:6vh 0}
   .step{min-height:auto;opacity:1;padding:36px 0;border-bottom:1px solid rgba(239,234,224,.1)}
 }
-@media(max-width:640px){
-  .wrap{padding:0 20px}
-  .sec{padding:72px 0}
+/* six menu entries need about 720 px, so the menu button starts earlier than the phone layout */
+@media(max-width:760px){
   .nav-links{display:none}
   .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--paper);
     flex-direction:column;gap:0;padding:10px 20px 18px;border-bottom:1px solid var(--line)}
   .nav-links.open a{color:var(--ink);padding:11px 0;border-bottom:1px solid var(--line2);width:100%}
   .nav-links.open .nav-cta{background:var(--verm);color:#fff!important;text-align:center;margin-top:10px;border:0}
   .burger{display:block}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .sec{padding:72px 0}
   .nav-logo{font-size:15px}
   .stat-grid{grid-template-columns:repeat(2,1fr)}
   .sk-grid,.cert-grid{grid-template-columns:1fr}
@@ -367,6 +370,7 @@ footer{background:var(--ink);color:#75736C;padding:36px 0;font-size:12.5px}
     <div class="nav-links" id="navLinks">
       <a href="#arc">The Arc</a>
       <a href="#work">Work</a>
+      <a href="#work" data-cat="Operations Loop">Operations Loop</a>
       <a href="#services">Services</a>
       <a href="#capabilities">Capabilities</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
@@ -749,6 +753,37 @@ function fabricSVG(D){
 }
 
 /* ============ PROJECTS ============ */
+/* A loop card draws its own cycle from p.loop.steps, clockwise from the top. */
+function loopSVG(L){
+  const W = 1600, H = 900, CX = 800, CY = 450, RX = 560, RY = 300, BW = 330, BH = 138, n = L.steps.length;
+  const F = 'font-family="Inter,sans-serif"';
+  const at = a => [CX + RX*Math.sin(a), CY - RY*Math.cos(a)];
+  /* the angle at which the ellipse leaves (or enters) a step's box, so an arrow never runs under one */
+  const edge = (a0, dir)=>{
+    const c = at(a0); let a = a0;
+    for(let k=0;k<400;k++){ a += dir*0.004; const q = at(a);
+      if(Math.abs(q[0]-c[0]) > BW/2+16 || Math.abs(q[1]-c[1]) > BH/2+16) break; }
+    return a;
+  };
+  let s = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(L.steps.map(x=>x.t).join(", then ")+", then back to "+L.steps[0].t)+'">'+
+    '<defs><marker id="lp" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#E5A94E"/></marker></defs>';
+  L.steps.forEach((x,i)=>{
+    const a = i*2*Math.PI/n, b = (i+1)*2*Math.PI/n, p1 = at(edge(a,1)), p2 = at(edge(b,-1));
+    s += '<path d="M'+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+' A'+RX+' '+RY+' 0 0 1 '+p2[0].toFixed(1)+' '+p2[1].toFixed(1)+
+         '" fill="none" stroke="#E5A94E" stroke-width="4" marker-end="url(#lp)"/>';
+  });
+  L.steps.forEach((x,i)=>{
+    const c = at(i*2*Math.PI/n), x0 = c[0]-BW/2, y0 = c[1]-BH/2;
+    s += '<rect x="'+x0.toFixed(1)+'" y="'+y0.toFixed(1)+'" width="'+BW+'" height="'+BH+'" rx="8" fill="#232830" stroke="#5C6E7C" stroke-width="2"/>'+
+         '<text x="'+c[0].toFixed(1)+'" y="'+(c[1]-10).toFixed(1)+'" text-anchor="middle" fill="#FCFAF7" font-size="42" font-weight="600" '+F+'>'+esc(x.t)+'</text>'+
+         '<text x="'+c[0].toFixed(1)+'" y="'+(c[1]+36).toFixed(1)+'" text-anchor="middle" fill="#B9BEC4" font-size="25" '+F+'>'+esc(x.s)+'</text>';
+  });
+  (L.centre||[]).forEach((t,i)=>{
+    s += '<text x="'+CX+'" y="'+(CY-4+i*50)+'" text-anchor="middle" fill="'+(i?"#B9BEC4":"#FCFAF7")+'" font-size="'+(i?29:44)+'" font-weight="'+(i?400:600)+'" '+F+'>'+esc(t)+'</text>';
+  });
+  return s + '</svg>';
+}
+
 function posterInner(p){
   if(p.kind === "diagram"){
     return '<figure class="diagram">'+engineSVG()+
@@ -763,6 +798,12 @@ function posterInner(p){
         '<span class="poster-no">'+esc(p.no)+'</span>'+
         '<span class="arch-ov">Open the rebuild guide ↗</span>'+
       '</a>';
+  }
+  if(p.kind === "loop"){
+    return '<a class="poster" style="display:block;text-decoration:none" href="'+esc(p.guide)+'" target="_blank" rel="noopener" '+
+        'aria-label="Open the rebuild guide for '+esc(p.title)+' — opens in a new tab">'+loopSVG(p.loop)+
+        '<span class="poster-no">'+esc(p.no)+'</span>'+
+        '<span class="poster-play">Open the rebuild guide ↗</span></a>';
   }
   if(p.kind === "report"){
     return '<a class="poster" style="display:block;text-decoration:none" href="'+esc(p.guide)+'" target="_blank" rel="noopener" '+
@@ -917,6 +958,10 @@ $("#burger").addEventListener("click", function(){
   this.setAttribute("aria-expanded", String(open));
   if(open) nav.classList.add("stuck"); else onScroll();
 });
+/* a menu entry with data-cat opens Work already filtered to that category */
+$$("#navLinks a[data-cat]").forEach(a=>a.addEventListener("click",()=>{
+  const b = $$(".filt").find(x=>x.dataset.f === a.dataset.cat); if(b) b.click();
+}));
 $$("#navLinks a").forEach(a=>a.addEventListener("click",()=>{
   $("#navLinks").classList.remove("open");
   $("#burger").setAttribute("aria-expanded","false");

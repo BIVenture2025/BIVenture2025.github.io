@@ -909,6 +909,38 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/teduh-samudera-cash-pack-pbi",
       note: "Synthetic data, fixed seed, January 2025 to November 2026; Teduh Samudera Energy and its partners are fictional and no figure represents a real company, bank or person. Published as source files, not a live report: the generator, an independent recount, the model, the report and a rebuild guide, with the limits named: titles state what the data shows rather than its cause, and forecast timing is shown by a chart, not a measure."
+    },
+    {
+      id: "centre-visit-loop",
+      category: "Operations Loop",
+      domain: "Field Visits & Action Follow-up",
+      no: "28",
+      kind: "loop",
+      title: "Centre Visit Loop — Sarang Riang Early Years",
+      meta: "Power Apps · Power Automate · Dataverse · Microsoft Fabric · Power BI",
+      loop: {
+        centre: ["Centre visit loop", "Each visit starts from the last one"],
+        steps: [
+          { t: "Plan",   s: "The day's visits, ranked" },
+          { t: "Visit",  s: "Check in on the phone" },
+          { t: "Survey", s: "Two steps, live score" },
+          { t: "Act",    s: "An owner and a due date" },
+          { t: "Verify", s: "Did the fix hold?" },
+          { t: "Score",  s: "Every night, in Fabric" }
+        ]
+      },
+      desc: "A post-visit survey on its own only describes problems. Here the survey is one step in a loop. A programme coach opens a phone app, sees which early-education centres to visit today and why, checks in and files the survey. A flow turns each problem into an action with an owner and a due date, and chases the late ones. The next visit checks whether the fix held. Every night Fabric scores all 64 centres and writes the visit priority back to the app, and a nine-page Power BI report shows coverage, centre health, open actions and what coaches say would help.",
+      use: "Any group whose head office visits its sites: schools and childcare, retail, franchises, clinics, facilities. It replaces a visit form that nobody follows up.",
+      tags: ["Power Apps", "Power Automate", "Dataverse", "Microsoft Fabric", "Copy job", "Direct Lake", "Power BI", "MLflow", "Python"],
+      signals: [
+        { v: "13 / 13", k: "Nights the whole chain ran by itself, 14 to 26 December 2026" },
+        { v: "29 / 29", k: "Headline figures in the model equal to an independent recount from the raw data" },
+        { v: "0.505", k: "Risk model's score on unseen data (AUC). Too weak to use, so a plain rule sets the priority" }
+      ],
+      guide: "https://biventure2025.github.io/centre-visit-loop/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/centre-visit-loop",
+      note: "Synthetic data from a seeded generator; Sarang Riang Early Years is fictional and there are no child or parent records. Published as a repository and a rebuild guide, not a live report, because the report uses row-level security. The limits are named: photo and location at check-in are built but not yet tested on a real phone."
     }
   ],
 

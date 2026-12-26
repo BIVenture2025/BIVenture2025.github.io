@@ -963,7 +963,7 @@ const CV = {
       guide: "https://biventure2025.github.io/room-ready/docs/guide.html",
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/room-ready",
-      note: "Synthetic data, fixed seed, January 2025 to December 2026; Tujuh Serai Hotels is fictional and there are no guest names. The report is live, the app is published as source with a rebuild guide, and the limits are named: the app was tested in a browser at phone width, not on a real phone, and the Malay wording has not been read by a hotel worker."
+      note: "Synthetic data, fixed seed, January 2025 to December 2026; Tujuh Serai Hotels is fictional and there are no guest names. The report is live, the app is published as source with a rebuild guide, and the limits are named: the app has been used on one Android phone, not on an iPhone, and the Malay wording has not been read by a hotel worker."
     }
   ],
 

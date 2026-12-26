@@ -941,6 +941,29 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/centre-visit-loop",
       note: "Synthetic data from a seeded generator; Sarang Riang Early Years is fictional and there are no child or parent records. Published as a repository and a rebuild guide, not a live report, because the report uses row-level security. The limits are named: photo and location at check-in are built but not yet tested on a real phone."
+    },
+    {
+      id: "room-ready",
+      category: "Operations Loop",
+      domain: "Hotel Operations & Room Maintenance",
+      no: "29",
+      kind: "powerbi",
+      title: "Room Ready — Tujuh Serai Hotels",
+      meta: "Power Apps · Power Automate · SharePoint · Power BI · Copilot Studio",
+      image: "img/room-ready.jpg",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiZTg5ZjUzNGMtNTQ4Yy00MmNlLTkwYzAtMWM3YWYzODBjY2IyIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "A blocked hotel room is easy to overprice. Here the usual estimate says blocked rooms cost RM625,555 in two years, but a hotel with a blocked room was full on only 47 nights, so the lost sales were RM51,851. A room attendant reports a fault on a phone in three taps, in English or Malay. A technician fixes it and a supervisor releases the room for sale. A seven-page Power BI report then shows what blocked rooms cost, where the time goes, which rooms break again, and which coming nights are quiet enough for planned work.",
+      use: "Hotels, serviced apartments, student housing, clinics: anywhere a room that is out of use costs money, and someone has to decide when to repair it.",
+      tags: ["Power Apps", "Power Automate", "SharePoint", "Power BI", "DAX", "DAX User-Defined Functions", "Copilot Studio", "Bilingual App", "Python"],
+      signals: [
+        { v: "RM51,851", k: "Lost sales from blocked rooms in two years. The usual estimate says RM625,555" },
+        { v: "89 / 89", k: "Figures in the published model equal to an independent recount from the raw data" },
+        { v: "0", k: "Premium licences needed: SharePoint lists and standard connectors only" }
+      ],
+      guide: "https://biventure2025.github.io/room-ready/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/room-ready",
+      note: "Synthetic data, fixed seed, January 2025 to December 2026; Tujuh Serai Hotels is fictional and there are no guest names. The report is live, the app is published as source with a rebuild guide, and the limits are named: the app was tested in a browser at phone width, not on a real phone, and the Malay wording has not been read by a hotel worker."
     }
   ],
 

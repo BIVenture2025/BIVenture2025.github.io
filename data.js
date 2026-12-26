@@ -336,25 +336,28 @@ const CV = {
       note: "Synthetic data; Meridian Pay is fictional and no figure represents a real company, merchant or cardholder. Published as a rebuildable reference \u2014 the generator, 18 KQL scripts, the dashboard as source, the model, the report generator and a step-by-step walkthrough, with the failures left in."
     },
     {
-      id: "credit-risk",
+      id: "credit-loss-desk",
       category: "Analytic Dashboard",
       domain: "Credit & Risk",
       no: "06",
       kind: "powerbi",
-      title: "IFRS 9 Credit Risk Analytics Suite",
-      meta: "7 chapters",
+      title: "Credit Loss Desk — Seri Lembayung Credit",
+      meta: "Power BI · Python · DAX functions · MFRS 9",
       featured: true,
-      image: "img/credit-risk.jpg",
-      desc: "A full credit risk platform following the expected-credit-loss chain from end to end: probability of default scoring, loss-given-default estimation, exposure modelling, three-stage classification, concentration and stress testing. Risk flags are generated automatically and written in plain language, so the exception finds the reviewer rather than the reviewer hunting the exception.",
-      use:  "Bank and corporate credit teams running IFRS 9 provisioning, regulatory reporting and portfolio stress testing.",
-      tags: ["Power BI", "Microsoft Fabric", "Credit Management", "Risk Modelling", "IFRS 9", "DAX", "Data Modelling", "Financial Analysis"],
+      image: "img/credit-loss-desk.jpg",
+      desc: "A lender sets money aside for loans it expects to lose. This report says how much, what moved it this year, and what happens if the economy turns: move a slider and every loan is recalculated inside the report. In the sample data the allowance rose 89% to RM 7.4M, and one product explains all of it. The report also marks its own default model: it expected 4 defaults in that product, and 14 happened. Seven pages cover the overview, the movement with its month-end journal, stages, a stress test, the borrowers to call first, and the model's record.",
+      use:  "Heads of credit and finance teams that have to explain the MFRS 9 or IFRS 9 allowance at month end, and defend it to a board or an auditor.",
+      tags: ["Power BI", "DAX", "DAX User-Defined Functions", "Python", "Credit Management", "Risk Modelling", "IFRS 9", "Stress Testing", "Financial Analysis"],
       signals: [
-        { v: "End-to-end", k: "Full ECL chain" },
-        { v: "PD · LGD · EAD", k: "Component modelling" },
-        { v: "Auto-narrative", k: "Risk flags in plain English" }
+        { v: "117,303", k: "Monthly loan allowances equal to a second calculation, loan by loan" },
+        { v: "RM 13.3M", k: "Allowance if unemployment rises 2 points and property falls 20%, against RM 7.4M booked" },
+        { v: "4 → 14", k: "Defaults expected and defaults that happened in SME revolving credit, shown on the report's own page" }
       ],
-      note: "Synthetic data; the domain draws on 15 years of credit management.",
-      url: "https://app.powerbi.com/view?r=eyJrIjoiYjc0NjRmZjQtZDY5OS00ZmQ4LWFiMDAtZTk3OTQwN2FlNGQxIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
+      guide: "https://biventure2025.github.io/credit-loss-desk/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/credit-loss-desk",
+      note: "Made-up loans from a seeded generator, November 2023 to October 2026; Seri Lembayung Credit is invented. The unemployment rate is real (Department of Statistics Malaysia, CC BY 4.0). The limits are named: scenario weights and the effect of unemployment on defaults are assumptions, and property prices do not come from a published index.",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiZGEwY2M4MWYtOGI4OS00Nzk4LWFhMDQtYWVhZmMyMThhZGRkIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
     },
     {
       id: "biz-performance",

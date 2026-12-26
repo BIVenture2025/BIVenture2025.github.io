@@ -357,7 +357,7 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/credit-loss-desk",
       note: "Made-up loans from a seeded generator, November 2023 to October 2026; Seri Lembayung Credit is invented. The unemployment rate is real (Department of Statistics Malaysia, CC BY 4.0). The limits are named: scenario weights and the effect of unemployment on defaults are assumptions, and property prices do not come from a published index.",
-      url: "https://app.powerbi.com/view?r=eyJrIjoiZGEwY2M4MWYtOGI4OS00Nzk4LWFhMDQtYWVhZmMyMThhZGRkIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
+      url: "https://app.powerbi.com/view?r=eyJrIjoiNWRmYTFmMjQtNGIxYi00M2IxLWE4MWMtNDYxMWU3MjQyMjZiIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9"
     },
     {
       id: "biz-performance",

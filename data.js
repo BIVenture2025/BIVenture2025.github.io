@@ -659,7 +659,7 @@ const CV = {
     {
       id: "fabric-rimbun-credit-desk",
       diagram: "rimbunDiagram",
-      category: "Data Platform",
+      category: "Operations Loop",
       domain: "Credit Management & Receivables",
       no: "19",
       kind: "architecture",
@@ -828,7 +828,7 @@ const CV = {
     },
     {
       id: "teduh-capex-afe-desk",
-      category: "Combined Solution",
+      category: "Operations Loop",
       domain: "Capital Projects & Approvals",
       no: "25",
       kind: "report",

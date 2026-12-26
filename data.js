@@ -951,7 +951,7 @@ const CV = {
       title: "Room Ready — Tujuh Serai Hotels",
       meta: "Power Apps · Power Automate · SharePoint · Power BI · Copilot Studio",
       image: "img/room-ready.jpg",
-      url: "https://app.powerbi.com/view?r=eyJrIjoiZTg5ZjUzNGMtNTQ4Yy00MmNlLTkwYzAtMWM3YWYzODBjY2IyIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiNmRhNzU0NWMtMDA0MC00M2ZmLTkzN2QtMTRmY2MzOGU3YzVhIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
       desc: "A blocked hotel room is easy to overprice. Here the usual estimate says blocked rooms cost RM625,555 in two years, but a hotel with a blocked room was full on only 47 nights, so the lost sales were RM51,851. A room attendant reports a fault on a phone in three taps, in English or Malay. A technician fixes it and a supervisor releases the room for sale. A seven-page Power BI report then shows what blocked rooms cost, where the time goes, which rooms break again, and which coming nights are quiet enough for planned work.",
       use: "Hotels, serviced apartments, student housing, clinics: anywhere a room that is out of use costs money, and someone has to decide when to repair it.",
       tags: ["Power Apps", "Power Automate", "SharePoint", "Power BI", "DAX", "DAX User-Defined Functions", "Copilot Studio", "Bilingual App", "Python"],

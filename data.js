@@ -991,6 +991,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/klang-valley-rail-watch",
       note: "Data: data.gov.my, CC BY 4.0. Independent analysis, no link with Prasarana, Rapid KL or the Government of Malaysia. The public report is a snapshot to 25 December 2026 and does not update; the daily load runs in a private workspace. The limits are named: events are typed in by hand, and the forecast range held 74% of days in tests, not the 80% it was built for."
+    },
+    {
+      id: "inspect-or-ship",
+      category: "Analytic Dashboard",
+      domain: "Manufacturing & Quality",
+      no: "31",
+      kind: "powerbi",
+      title: "Inspect or Ship — Weekend Project 1 of 10",
+      meta: "Power BI · DAX functions · Python",
+      image: "img/inspect-or-ship.jpg",
+      embedTxt: "Power BI report · real data, example costs",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiM2ZjM2EyNzktOThiZi00MmZhLWJjYTYtOGJiMzQ3ZjRkMTViIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Real data from a chip line: 1,567 units, 590 sensor readings each, and 104 failures at the line test. Which units should the plant inspect? The report prices four choices: inspect all, ship all, a one-line rule, and the best of five machine learning models. At RM 50 an inspection and RM 1,000 a missed failure, the rule saves 23% and the model 21%, too close to call. The rule pays only when a missed failure costs roughly 12 to 32 inspections. Set your own two costs and every figure is worked out again. Six pages.",
+      use:  "Quality managers, plant controllers and operations heads on any line with an end-of-line test: anyone who has to decide how much to inspect, and what a miss costs.",
+      tags: ["Power BI", "DAX", "DAX User-Defined Functions", "Python", "Machine Learning", "Cost of Quality", "Manufacturing", "Open Data"],
+      signals: [
+        { v: "23% / 21%", k: "Saved by a one-line rule and by the best of five models, against inspecting every unit" },
+        { v: "0.63, not 0.74", k: "Best model score in the order a factory lives it, against past and future mixed" },
+        { v: "206 / 206", k: "Figures in the published model equal to a separate count from the raw files" }
+      ],
+      guide: "https://biventure2025.github.io/inspect-or-ship/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/inspect-or-ship",
+      note: "Data: M. McCann and A. Johnston, SECOM, UCI Machine Learning Repository, CC BY 4.0. The ringgit costs are examples, not the factory's. The limits are named: one line, three months in 2008, 68 failures in the comparison, and an inspection is assumed to find every failure."
     }
   ],
 

@@ -1015,6 +1015,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/inspect-or-ship",
       note: "Data: M. McCann and A. Johnston, SECOM, UCI Machine Learning Repository, CC BY 4.0. The ringgit costs are examples, not the factory's. The limits are named: one line, three months in 2008, 68 failures in the comparison, and an inspection is assumed to find every failure."
+    },
+    {
+      id: "pay-floor",
+      category: "Analytic Dashboard",
+      domain: "HR & Payroll",
+      no: "32",
+      kind: "powerbi",
+      title: "Pay Floor — Weekend Project 2 of 10",
+      meta: "Power BI · live public data · Python",
+      image: "img/pay-floor.jpg",
+      embedTxt: "Power BI report · made-up payroll, real wages",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiODZiY2RjZWUtZjI0NS00N2FkLTg0MDgtMjdhNmRkNjBiNTY5IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Malaysia's minimum wage was announced to rise from RM1,700 to RM2,000 a month in June 2027. What would that cost a factory of 1,200 people? The report prices the rise person by person: pay, overtime, bonus and the employer's contributions. In this example the bill is RM2.15M a year, 4.2% of payroll, and 595 people end up on the same lowest pay, against 101 today. Keeping half of the pay gap costs RM2.63M. One page reads real Malaysian wages and shows what changed after the 2025 rise. Move three sliders and every figure is worked out again. Five pages.",
+      use:  "HR, payroll and finance managers in any company with people near the minimum wage: anyone who has to price a rise and decide what happens to the pay of the people just above it.",
+      tags: ["Power BI", "DAX", "DAX User-Defined Functions", "Power Query", "Python", "HR Analytics", "Payroll", "Manufacturing", "Open Data"],
+      signals: [
+        { v: "RM17, not RM12", k: "What RM1 more of monthly pay costs a year, once overtime, bonus and contributions follow" },
+        { v: "101 to 595", k: "People on the lowest pay, today and after the floor alone" },
+        { v: "263 / 263", k: "Figures in the published model equal to a separate count in Python" }
+      ],
+      guide: "https://biventure2025.github.io/pay-floor/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/pay-floor",
+      note: "Data: Department of Statistics Malaysia, OpenDOSM, formal sector wages, CC BY 4.0. The factory and its payroll are made up. The new rate was announced in Budget 2027 and was not yet gazetted on 27 December 2026. The limits are named: one invented factory, a one-month bonus, nobody leaves, and the wage page compares two years, so it does not prove what caused the change."
     }
   ],
 

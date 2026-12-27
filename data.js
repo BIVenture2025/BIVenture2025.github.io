@@ -1135,6 +1135,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/paid-twice",
       note: "The flow is real. The factory, the suppliers and the invoices are made up, and I hid the 20 doubles myself: finding 18 of them proves little. Two are missed because the amount changed too. Real payments: Cheshire West and Chester Council, April to June 2026, Open Government Licence. A repeat is not an error, and there is no link with the council."
+    },
+    {
+      id: "carbon-paper",
+      category: "Operations Loop",
+      domain: "Carbon and Trade",
+      no: "37",
+      kind: "powerbi",
+      title: "Carbon Paper — Weekend Project 7 of 10",
+      meta: "Fabric · Power Apps · Power Automate · Power BI",
+      image: "img/carbon-paper.jpg",
+      embedTxt: "Power BI report · real EU rule, made-up shipments",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiMDgyNDBiMzYtYzBkYy00NDg5LThmYTctOTdhMWUwNmMwYzYxIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "What will our carbon cost at Europe's border? Since 2026 a buyer in Europe pays for the carbon in the steel and aluminium he brings in. When nothing is proven, the EU uses its own number: €325 for a tonne of bolts from Malaysia. A letter from the mill can bring it to €83. A small app shows what one letter is worth, a flow asks a person to check it, and Fabric reads the EU's 122 tables and prices every shipment again. The report shows the bill, and which mill to ask next. Four pages.",
+      use:  "Exporters and their buyers who need a first estimate for CBAM, and a short list of which mills to ask for a proven number.",
+      tags: ["Microsoft Fabric", "Copy Job", "Notebooks", "Lakehouse", "Power Apps", "Canvas App", "Power Automate", "Approvals", "SharePoint", "Power BI", "DAX", "DAX User-Defined Functions", "CBAM", "Python", "Open Data"],
+      signals: [
+        { v: "€325 to €83", k: "One tonne of bolts from Malaysia, nothing proven against a proven number of 2.25" },
+        { v: "10,910", k: "EU values in 122 tables, read again on every run" },
+        { v: "441 / 441", k: "Figures in the published model equal to a separate count from the EU's own files" }
+      ],
+      guide: "https://biventure2025.github.io/carbon-paper/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/carbon-paper",
+      note: "The EU values, benchmarks, prices and the rule are real. The factory, the mills, their letters and the 180 shipments are made up. An estimate for goods of 2026, not an EU declaration and not customs advice. The EU's numbers are for goods without proof and say nothing about how a plant really works. A carbon price already paid at the origin is not in here. Source: European Commission, CC BY 4.0; no link with the Commission."
     }
   ],
 

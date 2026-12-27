@@ -1087,6 +1087,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/no-rest",
       note: "Data: Davari, Veloso, Ribeiro and Gama, MetroPT-3, UCI Machine Learning Repository, CC BY 4.0. An independent exercise, no link with the metro operator. The limits are named: one compressor on one train, not a factory machine, and four reported leaks. The rule sees a leak minutes after it starts, not days before. The alert was tested with replayed readings. The public report uses a copy of the Fabric results."
+    },
+    {
+      id: "hazard-in-a-minute",
+      category: "Operations Loop",
+      domain: "Workplace Safety",
+      no: "35",
+      kind: "powerbi",
+      title: "Hazard in a Minute — Weekend Project 5 of 10",
+      meta: "Power Apps · SharePoint · Power BI",
+      image: "img/hazard-in-a-minute.jpg",
+      embedTxt: "Power BI report · made-up factory, 140 reports",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiMGIxYzI0NjgtYjdjYi00MWQxLTg5ZDAtOGY3MzE5YmU4ODk1IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Can a worker report a hazard in one minute? A small phone app in Power Apps: five taps and a photo, in English or Bahasa Melayu, with no form. The app times itself, and my own run on a phone took 58 seconds. It promises when somebody will answer, sooner when the harm could be worse, and the worker sees the answer in the same app. The safety lead rates the risk, picks who fixes it and by when. The list lives in SharePoint. The Power BI report shows what is open today, worst first, and whether the promises were kept. Three pages.",
+      use:  "Safety and plant teams who still collect hazards on paper or in chat groups, and want a first working app on tools they may already have.",
+      tags: ["Power Apps", "Canvas App", "Responsive Layout", "SharePoint", "Power Fx", "Power BI", "DAX", "DAX User-Defined Functions", "Bilingual App", "Workplace Safety", "Manufacturing", "Python"],
+      signals: [
+        { v: "58 seconds", k: "One real report on my phone, from the first tap to Sent, with a photo" },
+        { v: "25 of 25", k: "Risk cases the app rates correctly, tested by a screen inside the app" },
+        { v: "421 / 421", k: "Figures in the published model equal to a separate count from the list" }
+      ],
+      guide: "https://biventure2025.github.io/hazard-in-a-minute/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/hazard-in-a-minute",
+      note: "The app is real. The factory, the people and the 140 reports are made up, so the figures in the report say nothing about any real workplace. The limits are named: no factory has used it, it needs a signal and a Microsoft 365 account for each worker, it is not anonymous, and it sends no message. The answer times are my choice. Risk levels follow the 2008 HIRARC guideline of the Department of Occupational Safety and Health Malaysia; no link with the department."
     }
   ],
 

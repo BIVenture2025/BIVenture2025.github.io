@@ -1111,6 +1111,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/hazard-in-a-minute",
       note: "The app is real. The factory, the people and the 140 reports are made up, so the figures in the report say nothing about any real workplace. The limits are named: no factory has used it, it needs a signal and a Microsoft 365 account for each worker, it is not anonymous, and it sends no message. The answer times are my choice. Risk levels follow the 2008 HIRARC guideline of the Department of Occupational Safety and Health Malaysia; no link with the department."
+    },
+    {
+      id: "paid-twice",
+      category: "Operations Loop",
+      domain: "Accounts Payable",
+      no: "36",
+      kind: "powerbi",
+      title: "Paid Twice — Weekend Project 6 of 10",
+      meta: "Power Automate · SharePoint · Power BI",
+      image: "img/paid-twice.jpg",
+      embedTxt: "Power BI report · made-up invoices, real payments",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiMmM5OTIzZDEtZjU3Ni00OGMwLTgxNTYtZTZhNmFhMDBmMmJlIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Did we pay this supplier twice? The same invoice number is easy to catch. 2O26/0117 with a letter O is not. A flow in Power Automate compares each new invoice with the earlier ones: amount, bank account and a cleaned number. If all three match, it puts the invoice on hold and asks a person, with both invoices side by side. It never pays anything. The report shows what each check costs in questions: 232 for the amount alone, 25 for the three together. In 9,141 real payments of a UK council, about one in five repeats a supplier and an amount within 60 days, so the amount alone cannot be the check. Three pages.",
+      use:  "Accounts payable teams whose finance system stops only an identical invoice number, and who want one more question before the money leaves.",
+      tags: ["Power Automate", "Approvals", "SharePoint", "Power Platform Solution", "Power BI", "DAX", "DAX User-Defined Functions", "Accounts Payable", "Duplicate Payments", "Internal Controls", "Python", "Open Data"],
+      signals: [
+        { v: "25, not 232", k: "Questions to a person for 1,220 made-up invoices, with the three things together" },
+        { v: "27 seconds", k: "From the invoice to the question, in one real run; answered on a phone" },
+        { v: "218 / 218", k: "Figures in the published model equal to a separate count from the files" }
+      ],
+      guide: "https://biventure2025.github.io/paid-twice/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/paid-twice",
+      note: "The flow is real. The factory, the suppliers and the invoices are made up, and I hid the 20 doubles myself: finding 18 of them proves little. Two are missed because the amount changed too. Real payments: Cheshire West and Chester Council, April to June 2026, Open Government Licence. A repeat is not an error, and there is no link with the council."
     }
   ],
 

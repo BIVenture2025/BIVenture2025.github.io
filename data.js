@@ -967,6 +967,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/room-ready",
       note: "Synthetic data, fixed seed, January 2025 to December 2026; Tujuh Serai Hotels is fictional and there are no guest names. The report is live, the app is published as source with a rebuild guide, and the limits are named: the app has been used on one Android phone, not on an iPhone, and the Malay wording has not been read by a hotel worker."
+    },
+    {
+      id: "klang-valley-rail-watch",
+      category: "Data Platform",
+      domain: "Public Transport & Forecasting",
+      no: "30",
+      kind: "powerbi",
+      title: "Klang Valley Rail Watch — What a New Line Changed",
+      meta: "Microsoft Fabric · Python · Direct Lake · Power BI · Power Automate",
+      image: "img/klang-valley-rail-watch.jpg",
+      embedTxt: "Power BI report · data to 25 December 2026",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiM2MxYzNmYTEtZDdkNi00NjMzLTljNzAtZGRjYmI1NjUyZTQ0IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Real open data: every station-to-station trip on Kuala Lumpur's LRT, MRT and Monorail since January 2023. A daily load on Microsoft Fabric checks each file against the publisher's own totals, forecasts entries per station for 14 days and flags the days that did not fit. The report also asks what the Shah Alam Line changed. The two stations linked to it gained 8,855 entries a working day, while nearby stations fell 4,230 below expected. That is a comparison, not proof of cause. Six pages, data to 25 December 2026.",
+      use: "Transport operators, city planners, retail and property teams near stations: anyone who has to say what a new service changed, and plan for the next two weeks.",
+      tags: ["Microsoft Fabric", "Lakehouse", "Data Pipelines", "Direct Lake", "Python", "Forecasting", "Power BI", "DAX", "DAX User-Defined Functions", "Power Automate", "Open Data"],
+      signals: [
+        { v: "796.8M", k: "Trips loaded. Every station pair adds up to the publisher's own totals" },
+        { v: "6.3%", k: "Average forecast miss per station and day. Repeating last week's same weekday misses by 8.9%" },
+        { v: "25 / 25", k: "Figures in the model equal to a separate SQL count from the raw files" }
+      ],
+      guide: "https://biventure2025.github.io/klang-valley-rail-watch/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/klang-valley-rail-watch",
+      note: "Data: data.gov.my, CC BY 4.0. Independent analysis, no link with Prasarana, Rapid KL or the Government of Malaysia. The public report is a snapshot to 25 December 2026 and does not update; the daily load runs in a private workspace. The limits are named: events are typed in by hand, and the forecast range held 74% of days in tests, not the 80% it was built for."
     }
   ],
 

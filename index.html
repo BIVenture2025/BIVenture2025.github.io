@@ -812,8 +812,8 @@ function posterInner(p){
         '<span class="poster-no">'+esc(p.no)+'</span>'+
         '<span class="poster-play">Open the rebuild guide ↗</span></a>';
   }
-  const label = p.kind === "video" ? "▶ &nbsp;Watch the demo" : "▶ &nbsp;Load live report";
-  const aria  = p.kind === "video" ? "Play the demo video for "+p.title : "Load the live report for "+p.title;
+  const label = p.kind === "video" ? "▶ &nbsp;Watch the demo" : (p.embedTxt ? "▶ &nbsp;Load report" : "▶ &nbsp;Load live report");
+  const aria  = p.kind === "video" ? "Play the demo video for "+p.title : (p.embedTxt ? "Load the report for " : "Load the live report for ")+p.title;
   return '<button class="poster" data-embed="'+esc(p.id)+'" aria-label="'+esc(aria)+'">'+
       (p.image ? '<img src="'+esc(p.image)+'" alt="" loading="lazy">' : '')+
       '<span class="poster-no">'+esc(p.no)+'</span>'+
@@ -822,7 +822,7 @@ function posterInner(p){
     '</button>'+
     '<div class="embed" id="emb-'+esc(p.id)+'" hidden>'+
       '<div class="embed-in'+(p.kind==="video"?" video":"")+'"></div>'+
-      '<div class="embed-bar"><span>'+(p.kind==="video"?"Prototype walkthrough":"Live Power BI report · interactive")+'</span>'+
+      '<div class="embed-bar"><span>'+(p.kind==="video"?"Prototype walkthrough":esc(p.embedTxt||"Live Power BI report · interactive"))+'</span>'+
       '<button data-close="'+esc(p.id)+'">Close</button></div>'+
     '</div>';
 }
@@ -883,7 +883,7 @@ document.addEventListener("click", e=>{
     if(!host.firstChild){
       const f = document.createElement("iframe");
       f.src = src;
-      f.title = p.title + (p.kind==="video" ? " — demo video" : " — live Power BI report");
+      f.title = p.title + (p.kind==="video" ? " — demo video" : (p.embedTxt ? " — Power BI report" : " — live Power BI report"));
       f.loading = "lazy"; f.allowFullscreen = true;
       if(p.kind === "video") f.allow = "autoplay; fullscreen";
       host.appendChild(f);

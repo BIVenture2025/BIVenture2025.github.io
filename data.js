@@ -1063,6 +1063,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/full-power",
       note: "Data: V E, Shin and Cho, Steel Industry Energy Consumption, UCI Machine Learning Repository, CC BY 4.0. An independent exercise, no link with the plant's owner. The limits are named: one plant, one year, and the test assumes that all work can wait. The rates are examples; in Malaysia a plant of this size may be on low voltage, with no charge per kW. The public report uses a copy of the Fabric results."
+    },
+    {
+      id: "no-rest",
+      category: "Analytic Dashboard",
+      domain: "Manufacturing & Maintenance",
+      no: "34",
+      kind: "powerbi",
+      title: "No Rest — Weekend Project 4 of 10",
+      meta: "Microsoft Fabric Real-Time Intelligence · Power BI · KQL",
+      image: "img/no-rest.jpg",
+      embedTxt: "Power BI report · 1.5 million real readings",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiYzA1YmUzYzUtODZiNy00NjZmLTgwNzAtMTZjZDBlOGFiYzM2IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Can we see a compressor fail in time? A healthy one works about two minutes, then rests. With an air leak it cannot rest: up to 30 hours in one go. The readings are real, 1.5 million from the compressor of a metro train in Porto, 2020. One rule in Microsoft Fabric counts the minutes without a rest and sends an email after 15. It finds all four reported leaks, one of them 2 hours 40 minutes before the train's own warning. It also goes off 26 other times, and no report explains them. Move the limit yourself. Four pages.",
+      use:  "Maintenance and plant teams who want a first live alert from a machine they already measure: one rule everybody can check, before any trained model.",
+      tags: ["Microsoft Fabric", "Real-Time Intelligence", "Eventstream", "Eventhouse", "KQL", "Activator", "Power BI", "DAX", "DAX User-Defined Functions", "Python", "Predictive Maintenance", "Manufacturing", "Open Data"],
+      signals: [
+        { v: "4 of 4", k: "Reported air leaks found with an alert after 15 minutes" },
+        { v: "72 seconds", k: "From the reading to the email, in a replay of recorded readings" },
+        { v: "902 / 902", k: "Figures in the published model equal to a separate count from the raw file" }
+      ],
+      guide: "https://biventure2025.github.io/no-rest/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/no-rest",
+      note: "Data: Davari, Veloso, Ribeiro and Gama, MetroPT-3, UCI Machine Learning Repository, CC BY 4.0. An independent exercise, no link with the metro operator. The limits are named: one compressor on one train, not a factory machine, and four reported leaks. The rule sees a leak minutes after it starts, not days before. The alert was tested with replayed readings. The public report uses a copy of the Fabric results."
     }
   ],
 

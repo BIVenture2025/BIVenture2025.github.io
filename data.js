@@ -1039,6 +1039,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/pay-floor",
       note: "Data: Department of Statistics Malaysia, OpenDOSM, formal sector wages, CC BY 4.0. The factory and its payroll are made up. The new rate was announced in Budget 2027 and was not yet gazetted on 27 December 2026. The limits are named: one invented factory, a one-month bonus, nobody leaves, and the wage page compares two years, so it does not prove what caused the change."
+    },
+    {
+      id: "full-power",
+      category: "Analytic Dashboard",
+      domain: "Energy & Manufacturing",
+      no: "33",
+      kind: "powerbi",
+      title: "Full Power — Weekend Project 3 of 10",
+      meta: "Microsoft Fabric · Power BI · Python",
+      image: "img/full-power.jpg",
+      embedTxt: "Power BI report · real readings, example rates",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiZGQ3NGFiYmQtNjEyOC00YzZkLTk0ODQtY2QwNTY2MmJjNzBlIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "How often does a factory need its full power? Real readings of a steel plant in South Korea, every 15 minutes of 2018: it is near its highest power for 79 hours a year and almost idle for 60% of the time. What if it had a power limit? Fifteen limits were played through the year in Microsoft Fabric, half hour by half hour. At 450 kW the highest power is 23% lower, and 0.4% of the energy has to wait, usually for 30 minutes. What that is worth depends on the rates: set your own with two sliders. Four pages.",
+      use:  "Plant, energy and finance managers on a tariff with a charge for the highest demand: anyone who wants to know what runs at the same time, and what would happen if it did not.",
+      tags: ["Microsoft Fabric", "Lakehouse", "Fabric Notebook", "Data Pipeline", "PySpark", "Power BI", "DAX", "DAX User-Defined Functions", "Python", "Energy", "Manufacturing", "Open Data"],
+      signals: [
+        { v: "79 hours", k: "A year at or above 80% of the highest power" },
+        { v: "0.4%", k: "Of the energy waits when the limit is 23% below the top" },
+        { v: "497 / 497", k: "Figures in the published model equal to a separate count from the raw file" }
+      ],
+      guide: "https://biventure2025.github.io/full-power/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/full-power",
+      note: "Data: V E, Shin and Cho, Steel Industry Energy Consumption, UCI Machine Learning Repository, CC BY 4.0. An independent exercise, no link with the plant's owner. The limits are named: one plant, one year, and the test assumes that all work can wait. The rates are examples; in Malaysia a plant of this size may be on low voltage, with no charge per kW. The public report uses a copy of the Fabric results."
     }
   ],
 

@@ -1183,6 +1183,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/just-ask",
       note: "The assistants, the flow and all 88 answers are real. The factory, its lists and the questions are made up, and I gave the marks myself with a rule written before the test. A small test on one evening: another day can go differently. The assistants stayed in the test window. The leaflets are from the UK's Health and Safety Executive, Open Government Licence v3.0; they are not Malaysian rules, this is not safety advice, and there is no link with HSE."
+    },
+    {
+      id: "eight-oclock",
+      category: "Operations Loop",
+      domain: "Shop Floor and Safety",
+      no: "39",
+      kind: "powerbi",
+      title: "Eight O'Clock — Weekend Project 9 of 10",
+      meta: "Microsoft Fabric · Power BI · Power Automate",
+      image: "img/eight-oclock.jpg",
+      embedTxt: "Power BI report · public data on a made-up calendar",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiZjg4MWY0NmUtOWU0Ny00MjIwLTg1ODMtOGUxNzE3ZjYyM2EwIiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "What needs my attention today? Eight reports can each show something in red. A Fabric notebook asks every red light one question, by when must somebody act, and plays a quarter morning by morning. Of 989 red lights, 133 needed somebody before the next morning, and on 19 of 91 mornings nothing did. Power Automate asks the report for the first three and sends them in one email. The report also shows what a morning page misses: 37 things could not wait, and only 7 of them were still open at eight. Four pages.",
+      use:  "Managers who open several dashboards every morning and want to know which one needs them first.",
+      tags: ["Microsoft Fabric", "PySpark Notebook", "Lakehouse", "Power BI", "DAX", "DAX User-Defined Functions", "What-If Slider", "Power Automate", "Alert Design", "Operations", "Python"],
+      signals: [
+        { v: "133 of 989", k: "Red lights that needed somebody before the next morning, about one in seven" },
+        { v: "19 of 91", k: "Mornings on which nothing needed anybody" },
+        { v: "670 / 670", k: "Figures in the published model equal to a separate count from the raw files" }
+      ],
+      guide: "https://biventure2025.github.io/eight-oclock/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/eight-oclock",
+      note: "The chip, power and compressor files are real, from 2008, 2018 and 2020 and from three different places; I moved them onto one made-up calendar. The factory, the pay list, hazards, invoices and letters are made up. What counts as red and the time to act are my choices: looking three days ahead, 265 things need somebody, not 133. Two test emails were sent, to myself, and nobody has worked with this list. Not safety advice. Data: UCI Machine Learning Repository, CC BY 4.0."
     }
   ],
 

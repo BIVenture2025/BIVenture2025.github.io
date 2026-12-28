@@ -1159,6 +1159,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/carbon-paper",
       note: "The EU values, benchmarks, prices and the rule are real. The factory, the mills, their letters and the 180 shipments are made up. An estimate for goods of 2026, not an EU declaration and not customs advice. The EU's numbers are for goods without proof and say nothing about how a plant really works. A carbon price already paid at the origin is not in here. Source: European Commission, CC BY 4.0; no link with the Commission."
+    },
+    {
+      id: "just-ask",
+      category: "Operations Loop",
+      domain: "Shop Floor and Safety",
+      no: "38",
+      kind: "powerbi",
+      title: "Just Ask — Weekend Project 8 of 10",
+      meta: "Copilot Studio · Power Automate · SharePoint · Power BI",
+      image: "img/just-ask.jpg",
+      embedTxt: "Power BI report · real answers, made-up factory",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiYTE1Y2ExZjQtZTQ3MS00OWNkLWFjNGQtYzVmMWU2Njg3ZWU4IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Can the factory floor just ask? Two versions of an assistant got the same 30 questions, with the right answers written down first. The first had the safety leaflets, the lists and a simple instruction. The second had to name its leaflet, count with a flow, or say that it does not know. The scores were almost the same: 23 and 24 right. But the first one said 0 slip hazards where the list had 52, and the second kept back the leaflet's guide for lifting. Every answer is in the report, word for word. Four pages.",
+      use:  "Teams who want to try an assistant on their own procedures, and need a small, fair test before anyone relies on it.",
+      tags: ["Copilot Studio", "AI Assistant", "Agent Testing", "Power Automate", "Agent Flow", "SharePoint", "Power BI", "DAX", "DAX User-Defined Functions", "Workplace Safety", "Python"],
+      signals: [
+        { v: "4 and 1", k: "Wrong answers of 30, simple instruction against strict rules" },
+        { v: "0 instead of 52", k: "Slip hazards, from the version that searched the list instead of counting with a flow" },
+        { v: "359 / 359", k: "Figures in the published model equal to a separate count from the raw answers" }
+      ],
+      guide: "https://biventure2025.github.io/just-ask/docs/guide.html",
+      guideTxt: "Rebuild guide ↗",
+      repo: "https://github.com/BIVenture2025/just-ask",
+      note: "The assistants, the flow and all 88 answers are real. The factory, its lists and the questions are made up, and I gave the marks myself with a rule written before the test. A small test on one evening: another day can go differently. The assistants stayed in the test window. The leaflets are from the UK's Health and Safety Executive, Open Government Licence v3.0; they are not Malaysian rules, this is not safety advice, and there is no link with HSE."
     }
   ],
 

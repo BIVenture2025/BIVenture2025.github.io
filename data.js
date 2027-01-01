@@ -1207,6 +1207,30 @@ const CV = {
       guideTxt: "Rebuild guide ↗",
       repo: "https://github.com/BIVenture2025/eight-oclock",
       note: "The chip, power and compressor files are real, from 2008, 2018 and 2020 and from three different places; I moved them onto one made-up calendar. The factory, the pay list, hazards, invoices and letters are made up. What counts as red and the time to act are my choices: looking three days ahead, 265 things need somebody, not 133. Two test emails were sent, to myself, and nobody has worked with this list. Not safety advice. Data: UCI Machine Learning Repository, CC BY 4.0."
+    },
+    {
+      id: "who-built-this",
+      category: "AI & Automation",
+      domain: "Design & Delivery",
+      no: "40",
+      kind: "powerbi",
+      title: "Who Built All This? — Weekend Project 10 of 10",
+      meta: "Claude · Power BI",
+      image: "img/who-built-this.jpg",
+      embedTxt: "Power BI report · a real build log",
+      url: "https://app.powerbi.com/view?r=eyJrIjoiNjk1YWRhNjQtZTVmZC00NzJmLTljMzgtZTZkZGM1MTJmMTU0IiwidCI6IjQ5MDk0YTAyLTRjNzktNGEyYy1iZDdmLThlZTBmMjgzN2Y0MSJ9",
+      desc: "Who built the nine projects before this one? Claude did, in 28 hours, with one night and all my waiting inside. I wrote 40 messages, and 21 of them only said Go. This report reads the build log: 49 faults, and who or what found each one. Counting 3,977 figures twice found two. Looking and clicking found 22. I found two, and one of them changed a whole story: why Malaysian rates for a Korean plant? Every fault is in the report, one by one. Four pages.",
+      use:  "Anyone who wants to build with an AI and asks what is left for a person to check. The guide has five short texts to copy: plan, yes, checks, fault log, before public.",
+      tags: ["Claude", "AI-Assisted Delivery", "Quality Checks", "Human in the Loop", "Power BI", "DAX", "DAX User-Defined Functions", "Python"],
+      signals: [
+        { v: "2 of 49", k: "Faults found by counting 3,977 figures twice" },
+        { v: "45 of 49", k: "Faults that were not about a number: stories, words, pages, tools, way of working" },
+        { v: "171 / 171", k: "Figures in the published model equal to a separate count from the log files" }
+      ],
+      guide: "https://biventure2025.github.io/who-built-this/docs/guide.html",
+      guideTxt: "Guide and templates ↗",
+      repo: "https://github.com/BIVenture2025/who-built-this",
+      note: "Claude kept the log, sorted its own faults and built this report, so read the list and judge. Faults that nobody saw are not in it. The task record of my PC was written by the machine. The nine projects use public or made-up data and have no real users. I did not measure the full cost, and I do not know how long a person would need, so nothing here says faster or cheaper. No link with Anthropic, the maker of Claude."
     }
   ],
 
